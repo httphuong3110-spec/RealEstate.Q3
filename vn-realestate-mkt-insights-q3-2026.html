@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BDS Vietnam | Marketing Insights Q3 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    /* ---- TOKENS ---- */
+    :root {
+      --ink:        #1a1a18;
+      --warm-stone: #f5f2ec;
+      --parchment:  #ede9df;
+      --gold:       #b8955a;
+      --gold-light: #d4b483;
+      --gold-pale:  #f0e6d0;
+      --forest:     #2c4a3e;
+      --forest-mid: #3d6357;
+      --mist:       #8a9e97;
+      --accent-red: #8b3a2e;
+      --white:      #ffffff;
+      --border:     rgba(184,149,90,0.25);
+
+      --f-display: 'Cormorant Garamond', Georgia, serif;
+      --f-body:    'DM Sans', system-ui, sans-serif;
+      --f-mono:    'DM Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--warm-stone);
+      color: var(--ink);
+      font-family: var(--f-body);
+      font-weight: 300;
+      line-height: 1.7;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    /* ---- UTILITY ---- */
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+    .tag {
+      display: inline-block;
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 3px 10px;
+      border-radius: 2px;
+    }
+    .tag.forest { color: var(--forest); border-color: var(--forest); }
+    .tag.red { color: var(--accent-red); border-color: var(--accent-red); }
+
+    /* ---- HEADER ---- */
+    header {
+      background: var(--forest);
+      color: var(--white);
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-grid {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      min-height: 520px;
+      align-items: stretch;
+    }
+
+    .header-left {
+      padding: 72px 64px 72px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .header-eyebrow {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .header-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    h1 {
+      font-family: var(--f-display);
+      font-size: clamp(38px, 5vw, 62px);
+      font-weight: 600;
+      line-height: 1.08;
+      color: var(--white);
+      margin-bottom: 24px;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+    }
+
+    .header-subtitle {
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      max-width: 440px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .header-meta {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .meta-label {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+    }
+    .meta-value {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gold-light);
+    }
+
+    .header-right {
+      background: var(--forest-mid);
+      padding: 64px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 28px;
+      position: relative;
+    }
+    .header-right::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .stat-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 4px;
+      padding: 20px 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .stat-num {
+      font-family: var(--f-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.4;
+    }
+    .stat-source {
+      font-family: var(--f-mono);
+      font-size: 9px;
+      color: rgba(255,255,255,0.3);
+      margin-top: 8px;
+    }
+
+    /* ---- NAV STRIPE ---- */
+    .nav-stripe {
+      background: var(--parchment);
+      border-bottom: 1px solid var(--border);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      overflow-x: auto;
+    }
+    .nav-link {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mist);
+      text-decoration: none;
+      padding: 16px 24px;
+      white-space: nowrap;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .nav-link:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+    /* ---- SECTIONS ---- */
+    section { padding: 80px 0; }
+    section:nth-child(even) { background: var(--parchment); }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+    .section-num {
+      font-family: var(--f-display);
+      font-size: 72px;
+      font-weight: 400;
+      color: var(--border);
+      line-height: 0.9;
+      flex-shrink: 0;
+      margin-top: -8px;
+    }
+    .section-title-group { flex: 1; }
+
+    h2 {
+      font-family: var(--f-display);
+      font-size: clamp(26px, 3.5vw, 40px);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--forest);
+      margin-bottom: 8px;
+    }
+    h2 em { font-style: italic; color: var(--gold); }
+
+    .section-desc {
+      font-size: 14px;
+      color: var(--mist);
+      max-width: 580px;
+      line-height: 1.6;
+    }
+
+    /* ---- MARKET OVERVIEW GRID ---- */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+    .overview-cell {
+      background: var(--warm-stone);
+      padding: 36px 32px;
+    }
+    .overview-cell.featured {
+      background: var(--forest);
+      color: var(--white);
+    }
+    .overview-cell.featured h3 { color: var(--gold-light); }
+    .overview-cell.featured p { color: rgba(255,255,255,0.72); }
+    .overview-cell h3 {
+      font-family: var(--f-display);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--forest);
+      margin-bottom: 12px;
+    }
+    .overview-cell p {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #4a4a46;
+    }
+    .kpi-row {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .kpi {
+      display: flex;
+      flex-direction: column;
+    }
+    .kpi-n {
+      font-family: var(--f-display);
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    .overview-cell.featured .kpi-n { color: var(--gold-light); }
+    .kpi-l {
+      font-size: 11px;
+      color: var(--mist);
+      line-height: 1.3;
+    }
+    .overview-cell.featured .kpi-l { color: rgba(255,255,255,0.5); }
+
+    /* ---- INSIGHT CARDS ---- */
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .insight-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 28px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .insight-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--gold);
+    }
+    .insight-card.forest-card::before { background: var(--forest); }
+    .insight-card.red-card::before { background: var(--accent-red); }
+    .insight-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 18px;
+    }
+    .insight-card.forest-card .insight-icon { background: rgba(44,74,62,0.1); }
+    .insight-card.red-card .insight-icon { background: rgba(139,58,46,0.1); }
+    .insight-card h4 {
+      font-family: var(--f-display);
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--forest);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .insight-card p {
+      font-size: 13.5px;
+      color: #5a5a54;
+      line-height: 1.65;
+    }
+    .source-tag {
+      display: block;
+      font-family: var(--f-mono);
+      font-size: 9.5px;
+      color: var(--mist);
+      margin-top: 14px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ---- DEVELOPER TABLE ---- */
+    .dev-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      margin-bottom: 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    thead tr {
+      background: var(--forest);
+      color: var(--white);
+    }
+    thead th {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 14px 20px;
+      text-align: left;
+      font-weight: 400;
+      color: rgba(255,255,255,0.7);
+      white-space: nowrap;
+    }
+    tbody tr { border-bottom: 1px solid var(--border); }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:nth-child(even) { background: var(--parchment); }
+    td {
+      padding: 14px 20px;
+      vertical-align: top;
+      color: #3a3a36;
+      line-height: 1.5;
+    }
+    td:first-child { font-weight: 500; color: var(--forest); }
+    .tier-badge {
+      display: inline-block;
+      font-size: 9px;
+      font-family: var(--f-mono);
+      padding: 2px 7px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .tier-1 { background: var(--forest); color: var(--white); }
+    .tier-2 { background: var(--gold-pale); color: var(--gold); border: 1px solid var(--gold); }
+    .tier-3 { background: #f0efeb; color: var(--mist); border: 1px solid var(--border); }
+
+    /* ---- MKT NEED CARDS ---- */
+    .mkt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .mkt-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 32px 28px;
+    }
+    .mkt-number {
+      font-family: var(--f-display);
+      font-size: 56px;
+      font-weight: 400;
+      color: var(--gold-pale);
+      line-height: 1;
+      margin-bottom: -8px;
+    }
+    .mkt-card h4 {
+      font-family: var(--f-display);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--forest);
+      margin-bottom: 14px;
+    }
+    .mkt-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mkt-card li {
+      font-size: 13.5px;
+      color: #4a4a46;
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .mkt-card li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+    }
+
+    /* ---- BUDGET SECTION ---- */
+    .budget-visual {
+      background: var(--forest);
+      color: var(--white);
+      padding: 48px;
+      border-radius: 2px;
+      margin-bottom: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+    }
+    .budget-tier { }
+    .budget-tier-label {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .budget-tier-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(255,255,255,0.1);
+    }
+    .budget-amount {
+      font-family: var(--f-display);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .budget-unit {
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 16px;
+    }
+    .budget-companies {
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.6;
+    }
+    .budget-bar {
+      height: 4px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 2px;
+      margin: 16px 0;
+      overflow: hidden;
+    }
+    .budget-bar-fill {
+      height: 100%;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* ---- CHANNEL MIX ---- */
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .channel-card {
+      border: 1px solid var(--border);
+      padding: 24px 20px;
+      background: var(--white);
+      text-align: center;
+    }
+    .channel-pct {
+      font-family: var(--f-display);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .channel-name {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mist);
+      margin-bottom: 10px;
+    }
+    .channel-note {
+      font-size: 12px;
+      color: #6a6a64;
+      line-height: 1.5;
+    }
+
+    /* ---- OPPORTUNITY BLOCK ---- */
+    .opp-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .opp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .opp-item {
+      background: var(--white);
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .opp-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      margin-top: 6px;
+    }
+    .opp-dot.forest { background: var(--forest); }
+    .opp-dot.red { background: var(--accent-red); }
+    .opp-item h5 {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--forest);
+      margin-bottom: 5px;
+    }
+    .opp-item p {
+      font-size: 13px;
+      color: #6a6a64;
+      line-height: 1.55;
+    }
+    .opp-sidebar {
+      background: var(--gold-pale);
+      border: 1px solid var(--gold);
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .opp-sidebar h4 {
+      font-family: var(--f-display);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--forest);
+    }
+    .quote-block {
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+    }
+    .quote-block p {
+      font-family: var(--f-display);
+      font-size: 15px;
+      font-style: italic;
+      color: var(--forest);
+      line-height: 1.5;
+    }
+    .quote-attr {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      color: var(--mist);
+      margin-top: 8px;
+      letter-spacing: 0.06em;
+    }
+
+    /* ---- SOURCES ---- */
+    .sources-section {
+      background: var(--ink) !important;
+      color: rgba(255,255,255,0.7);
+    }
+    .sources-section h2 { color: rgba(255,255,255,0.9); }
+    .sources-section .section-desc { color: rgba(255,255,255,0.4); }
+    .sources-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .source-item {
+      background: #1f1f1c;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .source-org {
+      font-family: var(--f-mono);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .source-title {
+      font-size: 13px;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.4;
+    }
+    .source-date {
+      font-size: 11px;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ---- FOOTER ---- */
+    footer {
+      background: var(--forest);
+      color: rgba(255,255,255,0.5);
+      padding: 32px 0;
+      font-size: 12px;
+      text-align: center;
+    }
+    footer strong { color: var(--gold-light); }
+
+    /* ---- RESPONSIVE ---- */
+    @media (max-width: 900px) {
+      .header-grid { grid-template-columns: 1fr; }
+      .header-right { display: none; }
+      .header-left { padding: 48px 0; }
+      .overview-grid { grid-template-columns: 1fr; }
+      .insight-grid { grid-template-columns: 1fr; }
+      .mkt-grid { grid-template-columns: 1fr; }
+      .budget-visual { grid-template-columns: 1fr; gap: 32px; }
+      .channel-grid { grid-template-columns: repeat(2, 1fr); }
+      .opp-grid { grid-template-columns: 1fr; }
+      .sources-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 580px) {
+      .container { padding: 0 20px; }
+      section { padding: 56px 0; }
+      .channel-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ---- PRINT ---- */
+    @media print {
+      .nav-stripe { display: none; }
+      section { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="container">
+    <div class="header-grid">
+      <div class="header-left">
+        <div class="header-eyebrow">Báo cáo Thị trường &bull; Q3 2026</div>
+        <h1>Marketing Insights<br><em>Bất Động Sản</em><br>Việt Nam</h1>
+        <p class="header-subtitle">Phân tích nhu cầu marketing, xu hướng ra mắt dự án, và landscape chi tiêu quảng cáo của các Chủ đầu tư BDS lớn tại Việt Nam trong bối cảnh thị trường bước vào chu kỳ "chọn lọc và bền vững" 2026–2027.</p>
+        <div class="header-meta">
+          <div class="meta-item">
+            <span class="meta-label">Kỳ báo cáo</span>
+            <span class="meta-value">Q3 2026 Outlook</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Nguồn tổng hợp</span>
+            <span class="meta-value">Savills, CBRE, Avison Young, DXS-FERI, Cushman &amp; Wakefield</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Cập nhật</span>
+            <span class="meta-value">Tháng 6, 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="stat-card">
+          <div class="stat-num">28</div>
+          <div class="stat-label">Dự án mới được launch trong Q1–Q2 2026 với tổng 20.964 căn hộ</div>
+          <div class="stat-source">Nguồn: B-Company Research, 04/2026</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">$5.39B</div>
+          <div class="stat-label">Quy mô chi tiêu digital ads toàn thị trường Việt Nam 2026 (tăng 9.1% YoY)</div>
+          <div class="stat-source">Nguồn: Research &amp; Markets / DPS.Media, 02/2026</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">+65%</div>
+          <div class="stat-label">Nguồn cung sơ cấp nhà ở tăng YoY trong Q1/2026 — thúc đẩy nhu cầu MKT lớn</div>
+          <div class="stat-source">Nguồn: DXS-FERI, 04/2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav-stripe">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-link" href="#market">Bức tranh thị trường</a>
+      <a class="nav-link" href="#developers">Chủ đầu tư</a>
+      <a class="nav-link" href="#mkt-needs">Nhu cầu MKT</a>
+      <a class="nav-link" href="#budget">Budget MKT</a>
+      <a class="nav-link" href="#channels">Kênh & xu hướng</a>
+      <a class="nav-link" href="#opportunity">Cơ hội cho Agency</a>
+      <a class="nav-link" href="#sources">Nguồn tham khảo</a>
+    </div>
+  </div>
+</nav>
+
+<!-- SECTION 1: MARKET OVERVIEW -->
+<section id="market">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">01</div>
+      <div class="section-title-group">
+        <span class="tag">Market Context</span>
+        <h2 style="margin-top:8px">Bức tranh thị trường BDS<br><em>Q2–Q3 2026</em></h2>
+        <p class="section-desc">Thị trường đang bước vào giai đoạn phục hồi có chọn lọc — không bùng nổ diện rộng, nhưng các chủ đầu tư có nền tảng pháp lý sạch và nguồn lực mạnh đang đẩy mạnh ra hàng.</p>
+      </div>
+    </div>
+
+    <div class="overview-grid">
+      <div class="overview-cell featured">
+        <h3>Chu kỳ "chọn lọc &amp; bền vững"</h3>
+        <p>Theo Savills Vietnam, 2026 sẽ không có sự phục hồi diện rộng. Thay vào đó, chính sách tiền tệ, khung giá đất mới (hiệu lực 1/1/2026), và Luật Đất đai 2024 sẽ tái định hình thị trường theo hướng thận trọng — tạo ra sự phân hóa rõ rệt giữa các phân khúc và vị trí.</p>
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-n">$47.6B</span>
+            <span class="kpi-l">Quy mô thị trường BDS<br>Việt Nam 2025</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-n">12.94%</span>
+            <span class="kpi-l">CAGR dự báo<br>2025–2033</span>
+          </div>
+        </div>
+        <p class="source-tag">Nguồn: Data Insights Market, 04/2026</p>
+      </div>
+      <div class="overview-cell">
+        <h3>Tín hiệu Q1–Q2 2026</h3>
+        <p>Q1/2026 ghi nhận 28 dự án kick-off nhưng chỉ 20 sự kiện mở bán — giảm mạnh so với 40 sự kiện Q4/2025. Hấp thụ chỉ đạt 14.616 căn (giảm 46% QoQ). Giá sơ cấp tăng nhẹ 1–2%, nhưng lãi suất vay thế chấp leo lên 10–14% đang kéo giảm cầu thực.</p>
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-n">77.912</span>
+            <span class="kpi-l">Căn nguồn cung sơ cấp<br>Q1/2026 (+65% YoY)</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-n">15–25%</span>
+            <span class="kpi-l">Tỷ lệ hấp thụ trung bình<br>theo vùng Q1/2026</span>
+          </div>
+        </div>
+        <p class="source-tag">Nguồn: DXS-FERI / Cushman &amp; Wakefield, 04–05/2026</p>
+      </div>
+      <div class="overview-cell">
+        <h3>HCMC — vùng trọng điểm</h3>
+        <p>Q1/2026 ghi nhận nguồn cung HCMC sụt giảm mạnh (~400 căn, giảm 73% QoQ) do nhà phát triển ưu tiên giải phóng hàng tồn thay vì mở bán mới. 98% nguồn cung mới dịch chuyển về vùng ven — Can Gio (Vinhomes Green Paradise), Global City (SOLA), Essenia Parkway.</p>
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-n">$8.400</span>
+            <span class="kpi-l">USD/sqm — Eaton Park<br>tại Nam Rạch Chiếc Q3/2025</span>
+          </div>
+        </div>
+        <p class="source-tag">Nguồn: Avison Young Q3/2025 &amp; Cushman &amp; Wakefield Q1/2026</p>
+      </div>
+      <div class="overview-cell">
+        <h3>Tâm lý chủ đầu tư</h3>
+        <p>Năm 2026 đánh dấu chiến lược của các CDT lớn tập trung vào: mở rộng quỹ đất, đẩy mạnh bàn giao, và tái định vị thương hiệu chứ không phải ồ ạt ra hàng mới. Ứng dụng công nghệ trong marketing (AI, data analytics, CRM) nổi lên như xu hướng cốt lõi để tối ưu chi phí.</p>
+        <div class="kpi-row">
+          <div class="kpi">
+            <span class="kpi-n">22.3%</span>
+            <span class="kpi-l">Tỷ trọng thảo luận media<br>về launch dự án mới</span>
+          </div>
+        </div>
+        <p class="source-tag">Nguồn: Vietnam Report JSC, 03/2026</p>
+      </div>
+    </div>
+
+    <div class="insight-grid">
+      <div class="insight-card">
+        <div class="insight-icon">🏗️</div>
+        <h4>Supply tăng mạnh — cạnh tranh bán hàng leo thang</h4>
+        <p>Khoảng 136.000 căn mới dự kiến tung ra trong 2026, tăng 40% so với 2025. Nguồn cung phân hóa theo vùng: Miền Bắc dẫn đầu (60K+ căn), Miền Nam 55K căn. Sức cạnh tranh lớn hơn đồng nghĩa nhu cầu marketing càng cấp thiết.</p>
+        <span class="source-tag">DXS-FERI Forecast, 01/2026</span>
+      </div>
+      <div class="insight-card forest-card">
+        <div class="insight-icon">⚖️</div>
+        <h4>Pháp lý mới — brand trust trở thành vũ khí marketing</h4>
+        <p>Luật Đất đai 2024, Luật Nhà ở 2023, khung giá đất từ 1/1/2026 và mã định danh BDS từ 1/3/2026 tạo áp lực lớn lên CDT nhỏ. Người mua ngày càng coi trọng tính pháp lý, uy tín thương hiệu và giá trị sử dụng thực — đây là điểm mấu chốt CDT cần truyền thông.</p>
+        <span class="source-tag">Savills Vietnam / Avison Young, Q1/2026</span>
+      </div>
+      <div class="insight-card red-card">
+        <div class="insight-icon">📱</div>
+        <h4>Digital-first — nhưng kênh đang phân mảnh</h4>
+        <p>Xu hướng chuyển dịch sang short-form video (TikTok, Reels), influencer dẫn chuyển đổi, và programmatic OOH gần dự án. Thị trường digital ads Việt Nam tăng 9.1%, đạt $5.39B trong 2026 — BDS là một trong những ngành chi đậm nhất.</p>
+        <span class="source-tag">DPS.Media / Mordor Intelligence, 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2: DEVELOPERS -->
+<section id="developers">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">02</div>
+      <div class="section-title-group">
+        <span class="tag">Key Players</span>
+        <h2 style="margin-top:8px">Các Chủ đầu tư<br><em>tiêu biểu</em></h2>
+        <p class="section-desc">Danh sách CDT đang dẫn dắt nguồn cung thị trường sơ cấp năm 2026, phân theo quy mô, định vị và hoạt động marketing.</p>
+      </div>
+    </div>
+
+    <div class="dev-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Chủ đầu tư</th>
+            <th>Tier</th>
+            <th>Định vị / Phân khúc</th>
+            <th>Dự án nổi bật đang marketing 2026</th>
+            <th>Xu hướng MKT</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Vinhomes (Vingroup)</td>
+            <td><span class="tier-badge tier-1">Tier 1</span></td>
+            <td>Đại đô thị tích hợp, mid–luxury</td>
+            <td>Vinhomes Green Paradise (Can Gio), Vinhomes Hải Vân Bay (Đà Nẵng)</td>
+            <td>Mass media + event quy mô lớn, OOH billboard, integrated digital</td>
+          </tr>
+          <tr>
+            <td>Masterise Homes</td>
+            <td><span class="tier-badge tier-1">Tier 1</span></td>
+            <td>Luxury & branded residences</td>
+            <td>Masteri Cosmo Central, Masteri Park Place, SOLA (The Global City), The Grand Hanoi</td>
+            <td>Brand storytelling, lifestyle content, KOL luxury, targeted digital</td>
+          </tr>
+          <tr>
+            <td>Sun Group</td>
+            <td><span class="tier-badge tier-1">Tier 1</span></td>
+            <td>Tourism-resort + urban mixed-use</td>
+            <td>Sun Symphony Residence (Đà Nẵng), resort hospitality pipeline</td>
+            <td>PR/Media, influencer travel, OOH tại sân bay, video production</td>
+          </tr>
+          <tr>
+            <td>Nam Long Group</td>
+            <td><span class="tier-badge tier-2">Tier 2</span></td>
+            <td>Mid-range tích hợp</td>
+            <td>Waterpoint, Mizuki Park, Akari City, Elyse Island, An Zen Residences</td>
+            <td>Performance marketing, lead gen, Facebook/Zalo ads, event bán hàng</td>
+          </tr>
+          <tr>
+            <td>Ecopark Group</td>
+            <td><span class="tier-badge tier-2">Tier 2</span></td>
+            <td>Green urban, mid–high end</td>
+            <td>Các giai đoạn mới tại đô thị Ecopark (Hưng Yên)</td>
+            <td>Brand content xanh, community building, SEO/Content marketing</td>
+          </tr>
+          <tr>
+            <td>Khang Điền</td>
+            <td><span class="tier-badge tier-2">Tier 2</span></td>
+            <td>Landed properties, mid–high end HCMC</td>
+            <td>Các sản phẩm nhà phố/biệt thự tại HCMC &amp; vùng ven</td>
+            <td>Digital ads, data-driven lead generation, CRM integration</td>
+          </tr>
+          <tr>
+            <td>Taseco Land</td>
+            <td><span class="tier-badge tier-2">Tier 2</span></td>
+            <td>Mid-range, target VND12T doanh thu 2026</td>
+            <td>Pipeline mở rộng mạnh, cần marketing support toàn diện</td>
+            <td>Integrated campaign, performance + branding</td>
+          </tr>
+          <tr>
+            <td>CapitaLand Vietnam / Gamuda Land</td>
+            <td><span class="tier-badge tier-2">Tier 2</span></td>
+            <td>Premium, FDI-backed</td>
+            <td>CapitaLand + Vinhomes JV, Gamuda portfolio tại HCMC</td>
+            <td>International-standard marketing, bilingual content, brand equity</td>
+          </tr>
+          <tr>
+            <td>MIK Group / Sunshine Group</td>
+            <td><span class="tier-badge tier-3">Tier 3</span></td>
+            <td>High-end condo, Hà Nội trọng điểm</td>
+            <td>Sunshine Sky City (HCMC)</td>
+            <td>Event marketing, showflat, digital ads, phiên livestream bán hàng</td>
+          </tr>
+          <tr>
+            <td>Phat Dat / Van Phu Invest / BIM Land</td>
+            <td><span class="tier-badge tier-3">Tier 3</span></td>
+            <td>Regional, niêm yết</td>
+            <td>Pipeline tùy tỉnh thành</td>
+            <td>PR/Media, project-based campaign, local OOH</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:12px;color:var(--mist);margin-top:-24px;margin-bottom:0">Nguồn tổng hợp: Vietnam Report JSC (Top 10 CDT uy tín 2026), Savills Vietnam, Avison Young, Cushman &amp; Wakefield, Realtique, Vietnam.vn</p>
+  </div>
+</section>
+
+<!-- SECTION 3: MKT NEEDS -->
+<section id="mkt-needs">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">03</div>
+      <div class="section-title-group">
+        <span class="tag">Marketing Needs</span>
+        <h2 style="margin-top:8px">Nhu cầu Marketing<br><em>của CDT Q3 2026</em></h2>
+        <p class="section-desc">Trong bối cảnh cung tăng mạnh nhưng hấp thụ chậm, áp lực marketing chuyển từ "tạo nhận biết" sang "thúc đẩy chuyển đổi có đo lường" — với 5 nhu cầu cốt lõi.</p>
+      </div>
+    </div>
+
+    <div class="mkt-grid">
+      <div class="mkt-card">
+        <div class="mkt-number">01</div>
+        <h4>Lead Generation &amp; Conversion</h4>
+        <ul>
+          <li>Performance marketing đa kênh: Meta Ads, Google Search, TikTok Ads, Zalo Ads</li>
+          <li>Remarketing và retargeting với audience phân tầng theo hành trình mua</li>
+          <li>Landing page tối ưu CRO + lead scoring tự động</li>
+          <li>Tích hợp CRM để track toàn bộ funnel từ click đến ký HĐ</li>
+          <li>Livestream bán hàng trên TikTok/Facebook tại sự kiện mở bán</li>
+        </ul>
+        <span class="source-tag">Insight: Absorption rate chỉ 15–25% tạo áp lực chuyển đổi cao — DXS-FERI, Cushman &amp; Wakefield 04-05/2026</span>
+      </div>
+      <div class="mkt-card">
+        <div class="mkt-number">02</div>
+        <h4>Brand Trust &amp; Credibility</h4>
+        <ul>
+          <li>PR và content pháp lý — minh bạch hóa thông tin dự án (sổ đỏ, tiến độ)</li>
+          <li>Branded content về cộng đồng cư dân, chất lượng sống thực tế</li>
+          <li>KOL/KOC trong lĩnh vực tài chính, lifestyle, gia đình trẻ</li>
+          <li>Case study &amp; testimonial từ cư dân hiện hữu</li>
+          <li>ESG &amp; green living content cho các dự án đô thị xanh</li>
+        </ul>
+        <span class="source-tag">Insight: CMO Masterise — người mua không chỉ cần nhà, cần cộng đồng sống — VIR, 05/2026</span>
+      </div>
+      <div class="mkt-card">
+        <div class="mkt-number">03</div>
+        <h4>Project Launch Campaign</h4>
+        <ul>
+          <li>Integrated campaign: teaser, reveal, launch event, post-launch sustain</li>
+          <li>360° production: TVC, key visual, virtual tour 3D, video drone</li>
+          <li>OOH lớn tại vị trí chiến lược gần dự án &amp; billboard cao tốc</li>
+          <li>Roadshow đa tỉnh thành cho các dự án vùng ven</li>
+          <li>Sự kiện mở bán quy mô lớn kết hợp livestream</li>
+        </ul>
+        <span class="source-tag">Insight: Q1/2026 có 28 kick-off nhưng chỉ 20 mở bán — nhu cầu campaign launch tập trung Q2–Q3 — DXS-FERI 04/2026</span>
+      </div>
+      <div class="mkt-card">
+        <div class="mkt-number">04</div>
+        <h4>Data &amp; Marketing Technology</h4>
+        <ul>
+          <li>Marketing Mix Modeling (MMM) để tối ưu phân bổ ngân sách đa kênh</li>
+          <li>CDP / DMP để phân tích hành vi khách hàng tiềm năng</li>
+          <li>AI-powered targeting và personalization cho từng segment</li>
+          <li>Dashboard báo cáo realtime theo dự án và kênh</li>
+          <li>Attribution modeling — từ ad impression đến booking</li>
+        </ul>
+        <span class="source-tag">Insight: Công nghệ trong quản lý và marketing đang là xu thế cốt lõi tăng năng lực cạnh tranh — The Investor, 02/2026</span>
+      </div>
+    </div>
+
+    <div class="insight-card" style="padding:28px 32px;background:var(--white);border:1px solid var(--border)">
+      <h4 style="font-family:var(--f-display);font-size:19px;font-weight:600;color:var(--forest);margin-bottom:12px">Xu hướng thêm: Lifestyle Marketing thay thế "Location &amp; Price"</h4>
+      <p style="font-size:14px;color:#4a4a46;line-height:1.7">Theo CMO Masterise Group Thi Anh Dao tại hội thảo tháng 5/2026: <em>"Thế hệ trẻ mua nhà không chỉ để ở, mà muốn ngôi nhà phản ánh lối sống, cá tính của họ. Họ quan tâm đến cộng đồng xung quanh, con cái chơi cùng ai, kết nối hàng xóm ra sao."</em> — điều này buộc CDT phải thay đổi chiến lược MKT: không còn chỉ đẩy vị trí hay tiềm năng tăng giá, mà phải xây dựng narrative về "hệ sinh thái sống" toàn diện.</p>
+      <span class="source-tag">Nguồn: Vietnam Investment Review, 05/2026 — "Vietnam real estate market enters new development cycle with higher requirements"</span>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4: BUDGET -->
+<section id="budget">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <div class="section-title-group">
+        <span class="tag">Budget Landscape</span>
+        <h2 style="margin-top:8px">Ước tính ngân sách<br><em>Marketing BDS</em></h2>
+        <p class="section-desc">Số liệu ước tính dựa trên quy mô doanh thu, số lượng dự án, và thông lệ chi tiêu MKT trong ngành BDS Việt Nam. Budget thực tế phụ thuộc vào từng dự án cụ thể.</p>
+      </div>
+    </div>
+
+    <div class="budget-visual">
+      <div class="budget-tier">
+        <div class="budget-tier-label">Tier 1 — National</div>
+        <div class="budget-amount">50–200</div>
+        <div class="budget-unit">tỷ VND / dự án launch lớn</div>
+        <div class="budget-bar"><div class="budget-bar-fill" style="width:100%"></div></div>
+        <div class="budget-companies">Vinhomes, Masterise Homes, Sun Group<br><br>Ngân sách tổng hàng năm có thể từ <strong>500–2.000+ tỷ VND</strong> bao gồm ATL/BTL/Digital toàn quốc. Vinhomes từng chi hàng trăm tỷ/năm cho quảng cáo và sự kiện đại đô thị.</div>
+      </div>
+      <div class="budget-tier">
+        <div class="budget-tier-label">Tier 2 — Regional</div>
+        <div class="budget-amount">10–50</div>
+        <div class="budget-unit">tỷ VND / dự án launch</div>
+        <div class="budget-bar"><div class="budget-bar-fill" style="width:60%"></div></div>
+        <div class="budget-companies">Nam Long, Ecopark, Khang Điền, Taseco Land, CapitaLand Vietnam, Gamuda Land<br><br>Campaign integrated 6–12 tháng cho 1 giai đoạn dự án. Digital chiếm 40–60% tổng ngân sách với focus lead generation.</div>
+      </div>
+      <div class="budget-tier">
+        <div class="budget-tier-label">Tier 3 — Project-based</div>
+        <div class="budget-amount">2–10</div>
+        <div class="budget-unit">tỷ VND / giai đoạn</div>
+        <div class="budget-bar"><div class="budget-bar-fill" style="width:30%"></div></div>
+        <div class="budget-companies">Các CDT tỉnh lẻ, dự án dưới 500 căn, CDT mới nổi<br><br>Tập trung Facebook/Zalo Ads + OOH địa phương + sự kiện mở bán. Xu hướng tăng tỷ trọng digital trong budget.</div>
+      </div>
+    </div>
+
+    <div class="insight-card" style="background:var(--gold-pale);border:1px solid var(--gold)">
+      <h4 style="font-family:var(--f-display);font-size:17px;font-weight:600;color:var(--forest);margin-bottom:10px">⚡ Tín hiệu budget mạnh cho H2 2026</h4>
+      <p style="font-size:14px;color:#4a4a46;line-height:1.65">Taseco Land đặt mục tiêu doanh thu <strong>12.000 tỷ VND</strong> trong 2026 — gấp 3 lần 2025. Nam Long nhắm <strong>20.000–30.000 tỷ VND</strong> doanh số/năm. Với quy mô tham vọng này, ngân sách marketing cần tỷ lệ thuận. Theo thông lệ ngành BDS Việt Nam, tỷ lệ chi MKT thường dao động <strong>2–5% doanh thu dự án</strong> — có nghĩa Taseco Land và Nam Long có thể chi 240–1.500 tỷ VND cho marketing trong 2026.</p>
+      <span class="source-tag">Nguồn: The Investor, 02/2026 — "Vietnam property developers' ambitions sharpen for 2026"</span>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: CHANNELS -->
+<section id="channels">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">05</div>
+      <div class="section-title-group">
+        <span class="tag">Channel Mix</span>
+        <h2 style="margin-top:8px">Kênh &amp; Xu hướng<br><em>truyền thông BDS</em></h2>
+        <p class="section-desc">CDT đang dịch chuyển mạnh từ mass media thuần túy sang digital-performance, trong khi OOH gần dự án vẫn giữ vai trò không thể thiếu.</p>
+      </div>
+    </div>
+
+    <div class="channel-grid">
+      <div class="channel-card">
+        <div class="channel-pct">35–45%</div>
+        <div class="channel-name">Digital Performance</div>
+        <div class="channel-note">Facebook/Meta, Google, TikTok Ads, Zalo. Ưu tiên lead gen, CPA, ROAS rõ ràng. Tỷ trọng đang tăng nhanh nhất.</div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-pct">20–30%</div>
+        <div class="channel-name">OOH / Billboard</div>
+        <div class="channel-note">CDT BDS là khách hàng lớn nhất ngành OOH. Billboard cao tốc, tấm lớn gần dự án, metro panels (Line 1 HCMC). DOOH đang tăng trưởng 5.73% CAGR.</div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-pct">15–20%</div>
+        <div class="channel-name">Event &amp; Sales Kit</div>
+        <div class="channel-note">Lễ mở bán, roadshow, showflat, nghiệm thu. Kết hợp livestream bán hàng để khuếch đại reach. Quan trọng để drive immediate conversion.</div>
+      </div>
+      <div class="channel-card">
+        <div class="channel-pct">10–15%</div>
+        <div class="channel-name">PR &amp; Content</div>
+        <div class="channel-note">Brand credibility qua báo chí tài chính, review KOL, SEO long-form. Đặc biệt quan trọng khi người mua quan tâm pháp lý &amp; uy tín CDT.</div>
+      </div>
+    </div>
+
+    <div class="insight-grid">
+      <div class="insight-card">
+        <div class="insight-icon">🎬</div>
+        <h4>Short-form Video chiếm lĩnh</h4>
+        <p>TikTok Ads và Reels đang "phá vỡ sự độc quyền" của Meta tại Việt Nam. CDT BDS bắt đầu sử dụng TikTok cho virtual tour, căn hộ model walkthrough, cư dân testimonial — đặc biệt hiệu quả với target 25–40 tuổi.</p>
+        <span class="source-tag">DPS.Media Digital Marketing Vietnam 2026</span>
+      </div>
+      <div class="insight-card forest-card">
+        <div class="insight-icon">📍</div>
+        <h4>Programmatic OOH gần dự án</h4>
+        <p>CDT ưu tiên large-format boards ngay gần vị trí dự án. HCMC Metro Line 1 ghi nhận 15 triệu lượt hành khách/quý với 120 panels — inventory vàng cho CDT vùng Thu Đức và vành đai Đông.</p>
+        <span class="source-tag">Mordor Intelligence OOH Vietnam 2026</span>
+      </div>
+      <div class="insight-card red-card">
+        <div class="insight-icon">🤖</div>
+        <h4>AI &amp; Data trong MKT BDS</h4>
+        <p>AI không còn là "nice to have" — từ chatbot tư vấn 24/7, predictive lead scoring, đến tự động hóa email/Zalo nuturing. CDT lớn đang đầu tư xây dựng CDP riêng hoặc partner với agency có MarTech stack mạnh.</p>
+        <span class="source-tag">Vietnam.vn / The Investor, 01–02/2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: OPPORTUNITY -->
+<section id="opportunity">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num">06</div>
+      <div class="section-title-group">
+        <span class="tag forest">Agency Opportunity</span>
+        <h2 style="margin-top:8px">Cơ hội cho Agency<br><em>Performance Marketing</em></h2>
+        <p class="section-desc">Góc nhìn từ PMAX: nơi CDT BDS đang "khát" nhất sự hỗ trợ từ đối tác agency có năng lực full-funnel.</p>
+      </div>
+    </div>
+
+    <div class="opp-grid">
+      <div class="opp-list">
+        <div class="opp-item">
+          <div class="opp-dot"></div>
+          <div>
+            <h5>Full-funnel Performance cho Launch Campaign</h5>
+            <p>CDT cần agency có thể quản lý toàn bộ từ awareness (video/display) đến lead gen (search/social) và retargeting — không chỉ chạy ads đơn lẻ. Đây là điểm mạnh của Total Performance Marketing.</p>
+          </div>
+        </div>
+        <div class="opp-item">
+          <div class="opp-dot forest"></div>
+          <div>
+            <h5>Marketing Mix Modeling (MMM) &amp; Measurement</h5>
+            <p>Với ngân sách lớn và đa kênh, CDT Tier 1–2 cần đo lường chính xác hiệu quả đầu tư. MMM giúp phân bổ budget tối ưu, giảm CPA — là câu chuyện bán hàng rất thuyết phục.</p>
+          </div>
+        </div>
+        <div class="opp-item">
+          <div class="opp-dot red"></div>
+          <div>
+            <h5>Zalo &amp; CRM Integration</h5>
+            <p>BDS là ngành mà Zalo OA + ZNS (Zalo Notification Service) cực kỳ hiệu quả cho nurturing leads. CDT cần agency hiểu Zalo ecosystem và kết nối được với HubSpot/Salesforce của họ.</p>
+          </div>
+        </div>
+        <div class="opp-item">
+          <div class="opp-dot"></div>
+          <div>
+            <h5>Creative Production cho Real Estate</h5>
+            <p>Virtual tour 3D, drone video, lifestyle content, key visual campaign — CDT ngày càng cần content production chất lượng cao tích hợp trong gói media. Agency không chỉ mua ads mà còn produce nội dung.</p>
+          </div>
+        </div>
+        <div class="opp-item">
+          <div class="opp-dot forest"></div>
+          <div>
+            <h5>Tier 2 CDT đang "mở cửa" với agency độc lập</h5>
+            <p>Các CDT như Taseco Land, Van Phu Invest, BIM Land, Phat Dat đang đặt mục tiêu tăng trưởng mạnh trong 2026 nhưng chưa có in-house marketing team đủ mạnh — họ cần agency chiến lược lâu dài.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="opp-sidebar">
+        <h4>Quotes đáng chú ý</h4>
+
+        <div class="quote-block">
+          <p>"Ứng dụng công nghệ trong quản lý, marketing và giao dịch đang nổi lên như xu thế chính để nâng cao hiệu quả."</p>
+          <div class="quote-attr">— The Investor, 02/2026<br>Vietnam property developers' ambitions sharpen for 2026</div>
+        </div>
+
+        <div class="quote-block">
+          <p>"Thị trường real estate 2026 sẽ không quay lại giai đoạn tăng trưởng nhanh — thay vào đó sẽ chuyển sang giai đoạn ổn định, minh bạch và bền vững hơn."</p>
+          <div class="quote-attr">— DXS-FERI Forecast Report, 04/2026</div>
+        </div>
+
+        <div class="quote-block">
+          <p>"Outsourcing marketing đã trở thành trụ cột chiến lược cốt lõi, không chỉ là backup chiến thuật."</p>
+          <div class="quote-attr">— Savills Place, "Top 8 Real Estate Marketing Agencies in Vietnam", 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7: SOURCES -->
+<section id="sources" class="sources-section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-num" style="color:rgba(255,255,255,0.06)">07</div>
+      <div class="section-title-group">
+        <span class="tag" style="color:var(--gold);border-color:var(--gold)">References</span>
+        <h2 style="margin-top:8px">Nguồn tham khảo</h2>
+        <p class="section-desc" style="color:rgba(255,255,255,0.4)">Toàn bộ dữ liệu trong báo cáo được tổng hợp từ các nguồn nghiên cứu thị trường uy tín.</p>
+      </div>
+    </div>
+
+    <div class="sources-grid">
+      <div class="source-item">
+        <span class="source-org">Savills Vietnam</span>
+        <span class="source-title">Viet Nam Real Estate 2026: The Market Enters A New Growth Cycle Of Selective Sustainability</span>
+        <span class="source-date">01/2026 — savills.com.vn</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Avison Young Vietnam</span>
+        <span class="source-title">Quarterly Report of Vietnam Real Estate Q3/2025 &amp; Q1/2026</span>
+        <span class="source-date">10/2025 &amp; 04/2026 — avisonyoung.com</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">DXS-FERI (Dat Xanh Services)</span>
+        <span class="source-title">Vietnam Real Estate Market Report 2025 &amp; Forecast 2026 — "Chu kỳ chọn lọc và thích ứng"</span>
+        <span class="source-date">01/2026 &amp; 04/2026 — vietnam.vn</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Cushman &amp; Wakefield</span>
+        <span class="source-title">Ho Chi Minh City Residential MarketBeat Q1/2026</span>
+        <span class="source-date">05/2026 — cushmanwakefield.com</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">B-Company Research</span>
+        <span class="source-title">Real Estate Market Outlook in Vietnam in 2026</span>
+        <span class="source-date">04/2026 — b-company.jp</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Vietnam Report JSC / VietnamPlus</span>
+        <span class="source-title">Top 10 Reputable Real Estate Companies in Vietnam 2026</span>
+        <span class="source-date">03/2026 — vietnamplus.vn</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">The Investor (Vietnam)</span>
+        <span class="source-title">Vietnam Property Developers' Ambitions Sharpen for 2026</span>
+        <span class="source-date">02/2026 — theinvestor.vn</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Vietnam Investment Review</span>
+        <span class="source-title">Vietnam Real Estate Market Enters New Development Cycle with Higher Requirements</span>
+        <span class="source-date">05/2026 — vir.com.vn</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">DPS.Media</span>
+        <span class="source-title">Digital Marketing Vietnam 2026 — Comprehensive Market Analysis</span>
+        <span class="source-date">02/2026 — dps.media</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Mordor Intelligence</span>
+        <span class="source-title">Vietnam Residential Real Estate Market 2026–2031 &amp; Vietnam OOH/DOOH Market</span>
+        <span class="source-date">01–02/2026 — mordorintelligence.com</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">Savills Singapore</span>
+        <span class="source-title">Top 8 Real Estate Marketing Agencies in Viet Nam (2026)</span>
+        <span class="source-date">2026 — savills.com.sg</span>
+      </div>
+      <div class="source-item">
+        <span class="source-org">La Quinta / NSI / Global Property Guide</span>
+        <span class="source-title">Vietnamese Real Estate: Predicting Market for 2026; Vietnam Residential Property Market Analysis 2026</span>
+        <span class="source-date">01/2026 — globalpropertyguide.com</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>Báo cáo tổng hợp bởi <strong>PMAX — Total Performance Marketing Agency</strong> &bull; Dữ liệu cập nhật tháng 6/2026 &bull; Chỉ phục vụ mục đích nội bộ &amp; BD</p>
+  </div>
+</footer>
+
+</body>
+</html>
